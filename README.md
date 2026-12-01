@@ -110,3 +110,7 @@ Detailed project documentation, transformation examples, data dictionary, and SQ
 ## Project Outcome
 
 Successfully developed an end-to-end manufacturing analytics pipeline using Databricks Medallion Architecture and created an interactive dashboard to support production and quality analysis.
+
+## Project Architecture
+
+![Manufacturing Architecture](01_Manufacturing_Production_Quality_Analytics/assets/manufacturing_architecture.png)
