@@ -113,4 +113,4 @@ Successfully developed an end-to-end manufacturing analytics pipeline using Data
 
 ## Project Architecture
 
-![Manufacturing Architecture](01_Manufacturing_Production_Quality_Analytics/assets/manufacturing_architecture.png)
+![Manufacturing Architecture](01_Manufacturing_Production_Quality_Analytics/assets/Manufacturing%20Analytics%20Pipeline%20Architecture.png)
