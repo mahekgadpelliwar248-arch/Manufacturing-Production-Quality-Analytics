@@ -46,3 +46,8 @@ See `examples/my_transformation.py`.
 
 ## Project Outcome
 Developed an end-to-end manufacturing analytics solution using the Medallion Architecture for data ingestion, validation, transformation, and visualization.
+
+## Project Architecture
+
+![Manufacturing Architecture](assets/manufacturing_architecture.png)
+
