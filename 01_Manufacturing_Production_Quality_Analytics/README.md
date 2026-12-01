@@ -50,3 +50,18 @@ Developed an end-to-end manufacturing analytics solution using the Medallion Arc
 ## Project Architecture
 
 ![Manufacturing Architecture](01_Manufacturing_Production_Quality_Analytics/assets/Manufacturing%20Analytics%20Pipeline%20Architecture.png)
+
+## Dashboard Screenshots
+
+### 1. Production Overview
+
+![Production Overview](assets/dashboard_screenshots/Screenshot%202026-12-01%20191947.png)
+
+### 2. Machine Performance
+
+![Machine Performance](assets/dashboard_screenshots/Screenshot%202026-12-01%20192025.png)
+
+### 3. Quality & Downtime Analysis
+
+![Quality & Downtime Analysis](assets/dashboard_screenshots/Screenshot%202026-12-01%20192040.png)
+
